@@ -26,12 +26,19 @@ Keys and seed phrases are generated locally in your browser with the Web Crypto 
 
 ## Features
 
-- Testnet / Mainnet (not launched) network selection
-- Single key or seed sheet (12 / 24 words)
-- Taproot (recommended), SegWit, or Legacy address types
-- Spend + vault sheets, multiple wallets per print run
-- Print ruler / zoom calibration for accurate paper sizing
-- BIP38 note decryption
+- Live at https://8ie8ieengine.xyz/paper-wallet.html — this repo file is
+  byte-identical to the live generator (sha256 `8163a126…895`, verified
+  2026-12-25). Offline single file, CSP `connect-src 'none'`, no
+  storage/network/analytics, auto-clear, Back/Close with leave-confirm if
+  generated-but-unprinted.
+- Three print styles, same address/WIF/amount when switching, print
+  selected style only: **A Secret Side** (red/black 4-panel fold/seal),
+  **B Classic Orange** (bifold), **C Basic Fold-Half** (white one-page +
+  numbered how-to).
+- QR + print + import-verify (seed or WIF) before funding.
+- Derivation: testnet coin type **1** (`m/86'/1'/0'/0/0`, same tkat1 as
+  the web wallet); mainnet coin type **3001** — **mainnet NOT live**.
+  WIF prefixes: testnet 241 / mainnet 203.
 
 ## License
 
