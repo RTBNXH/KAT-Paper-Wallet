@@ -26,9 +26,13 @@ Keys and seed phrases are generated locally in your browser with the Web Crypto 
 
 ## Features
 
-- Live at https://8ie8ieengine.xyz/paper-wallet.html — this repo file is
-  byte-identical to the live generator (sha256 `8163a126…895`, verified
-  2026-12-25). Offline single file, CSP `connect-src 'none'`, no
+- Live at https://8ie8ieengine.xyz/paper-wallet.html. This repo file
+  (sha256 `da59b77c…ddd`) carries the KAT-2026-047 hash-pinned CSP and
+  is **not yet deployed** — it is no longer byte-identical to live
+  until the pinned file is published and the live hash re-verified.
+  Offline single file, CSP `connect-src 'none'` with every inline
+  script/style block pinned by sha256 (no `'unsafe-inline'`;
+  `tests/test_csp.py` re-verifies the pins), no
   storage/network/analytics, auto-clear, Back/Close with leave-confirm if
   generated-but-unprinted.
 - Three print styles, same address/WIF/amount when switching, print
