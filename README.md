@@ -1,5 +1,8 @@
 # KAT Paper Wallet
 
+> **Status — 2026-12-29:** KAT testnet is live; check current height/peers at https://gateway.8ie8ieengine.xyz/api/status and explore at https://8ie8ieengine.xyz. Testnet KAT has no value. KAT mainnet is NOT live and remains NO-GO until independent review. CPU-only RandomX; AuxPoW inert; 12.375 KAT/block; 150-second target. Build functional technology that lasts.
+
+
 Single-file paper wallet generator for KAT (Killah Audio Tools), part of the RTBNXH ecosystem.
 
 ## Status
